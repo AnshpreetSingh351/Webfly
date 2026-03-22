@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WEBFLY — Digital Marketing Agency</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Cormorant+Garamond:ital,wght@1,400;1,600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ══ NAV ══ -->
+  <nav>
+    <a href="#home" class="logo">WEB<span class="logo-fly">FLY</span><span class="logo-icon"></span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#clients">Clients</a></li>
+      <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-links">
+      <li><a href="#home"    onclick="closeMenu()">Home</a></li>
+      <li><a href="#about"   onclick="closeMenu()">About</a></li>
+      <li><a href="#clients" onclick="closeMenu()">Clients</a></li>
+      <li><a href="#contact" onclick="closeMenu()" class="mobile-cta">Contact Us</a></li>
+    </ul>
+  </div>
+  <div class="menu-overlay" id="menuOverlay" onclick="closeMenu()"></div>
+
+  <!-- ══ HERO ══ -->
+  <section id="home">
+    <div class="hero-blob"></div>
+    <div class="hero-blob2"></div>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-chip">Award-Winning Agency</span>
+        </div>
+        <h1>WE MAKE<br>BRANDS <span class="italic-word">soar</span><br>ONLINE</h1>
+        <p class="hero-sub">Data-driven campaigns. Creative storytelling. Measurable growth. WebFly transforms your digital presence into your most powerful business asset.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Start Growing</a>
+          <a href="#about"   class="btn-outline">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-card-wrap">
+        <div class="hero-card">
+          <div class="card-title">Agency at a Glance</div>
+          <div class="card-stats">
+            <div class="card-stat-box"><div class="card-stat-num">50+</div><div class="card-stat-label">Projects Done</div></div>
+            <div class="card-stat-box"><div class="card-stat-num">1.5+</div><div class="card-stat-label">Years Active</div></div>
+            <div class="card-stat-box"><div class="card-stat-num">98%</div><div class="card-stat-label">Retention</div></div>
+            <div class="card-stat-box"><div class="card-stat-num">$1M</div><div class="card-stat-label">Revenue</div></div>
+          </div>
+          <div class="card-services">
+            <div class="card-service-row"><span>SEO &amp; Content</span><span class="service-badge">Top Service</span></div>
+            <div class="card-service-row"><span>Performance Marketing</span><span class="service-badge teal">High ROI</span></div>
+            <div class="card-service-row"><span>Social Media</span><span class="service-badge">Trending</span></div>
+            <div class="card-service-row"><span>Web Design</span><span class="service-badge teal">Premium</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile stats strip (hidden on desktop via CSS) -->
+    <div class="hero-stats-mobile">
+      <div class="hsm-item"><span class="hsm-num">50+</span><span class="hsm-label">Projects</span></div>
+      <div class="hsm-item"><span class="hsm-num">1.5+</span><span class="hsm-label">Years</span></div>
+      <div class="hsm-item"><span class="hsm-num">98%</span><span class="hsm-label">Retention</span></div>
+      <div class="hsm-item"><span class="hsm-num">$1M</span><span class="hsm-label">Revenue</span></div>
+    </div>
+  </section>
+
+  <!-- ══ MARQUEE ══ -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="marquee-dot"></span>SEO &amp; Content</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Paid Media</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Social Media</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Brand Identity</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Web Design</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Email Marketing</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Analytics &amp; CRO</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Influencer Marketing</div>
+      <!-- duplicate for seamless loop -->
+      <div class="marquee-item"><span class="marquee-dot"></span>SEO &amp; Content</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Paid Media</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Social Media</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Brand Identity</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Web Design</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Email Marketing</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Analytics &amp; CRO</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Influencer Marketing</div>
+    </div>
+  </div>
+
+  <!-- ══ ABOUT ══ -->
+  <section id="about">
+    <div class="about-left reveal">
+      <div class="section-label">Who We Are</div>
+      <h2>FLYING YOUR BRAND <span class="grad">HIGHER</span></h2>
+      <p>WebFly was founded on a simple conviction — <strong>digital marketing should be honest, intelligent, and radically effective.</strong> From 2024, we've helped over 50 brands break through the noise.</p>
+      <p>We don't chase vanity metrics. We obsess over real conversions, real revenue, and lasting relationships between brands and the people who love them.</p>
+      <p>Our team of <strong>42 specialists</strong> across strategy, creative, and technology work as one cohesive unit, embedded in your goals from day one.</p>
+      <div class="about-values">
+        <div class="value-card">
+          <div class="value-icon">🔍</div>
+          <div class="value-title">Transparency</div>
+          <div class="value-desc">Full visibility into every campaign and decision.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">⚡</div>
+          <div class="value-title">Innovation</div>
+          <div class="value-desc">Ahead of algorithm shifts and market trends.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">📈</div>
+          <div class="value-title">Results</div>
+          <div class="value-desc">KPIs tied to your real business outcomes.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">🤝</div>
+          <div class="value-title">Partnership</div>
+          <div class="value-desc">Every milestone, side by side.</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-right reveal">
+      <div class="about-visual-grid">
+        <div class="av-card accent-card tall">
+          <div>
+            <div class="av-num">8+</div>
+            <div class="av-label" style="color:rgba(255,255,255,0.4)">Years of Excellence</div>
+            <div class="av-tagline">"We don't just run campaigns — we build growth engines."</div>
+          </div>
+          <div>
+            <div class="av-bar-wrap">
+              <div class="av-bar-label"><span>Avg. ROAS</span><span style="color:#fff">4.8×</span></div>
+              <div class="av-bar"><div class="av-bar-fill" style="width:82%"></div></div>
+            </div>
+            <div class="av-bar-wrap" style="margin-top:0.8rem">
+              <div class="av-bar-label"><span>Client Retention</span><span style="color:#fff">98%</span></div>
+              <div class="av-bar"><div class="av-bar-fill" style="width:98%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="av-card"><div class="av-num">50+</div><div class="av-label">Projects Delivered</div></div>
+        <div class="av-card"><div class="av-num">$1M</div><div class="av-label">Revenue Generated</div></div>
+        <div class="av-card"><div class="av-num">200+</div><div class="av-label">Happy Clients</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CLIENTS ══ -->
+  <section id="clients">
+    <div class="clients-header reveal">
+      <div class="section-label">Trusted Partners</div>
+      <h2>BRANDS THAT <span class="grad">FLY WITH US</span></h2>
+      <p class="clients-sub">From fast-growing startups to established enterprises — brands that trust WebFly to power their digital growth.</p>
+    </div>
+
+    <div class="clients-grid reveal">
+      <div class="client-logo-card">
+        <img src="image/bevzilla-removebg-preview.png" alt="Bevzilla" class="client-img">
+      </div>
+      <div class="client-logo-card">
+       <img src="image/oswal-removebg-preview.png" alt="">
+      </div>
+      <div class="client-logo-card">
+        <img src="image/cm-removebg-preview.png" alt="cm infinia
+        ">
+      </div>
+      <div class="client-logo-card">
+    <img src="image/lodha-removebg-preview.png" alt="">
+      </div>
+      <div class="client-logo-card">
+        <img src="image/camella-removebg-preview.png" alt="">
+      </div>
+      <div class="client-logo-card">
+      <img src="image/subko-removebg-preview.png" alt="">
+      </div>
+      <div class="client-logo-card">
+  <img src="image/vardhman.png" alt="">
+      </div>
+      <div class="client-logo-card">
+     <img src="image/sleepy_owl-removebg-preview.png" alt="">
+      </div>
+      <div class="client-logo-card">
+      <img src="image/trident.png" alt="">
+      </div>
+      <div class="client-logo-card">
+   <img src="image/blue.png" alt="">
+      </div>
+      <div class="client-logo-card">
+    <img src="image/mdb.png" alt="">
+      </div>
+      <div class="client-logo-card">
+      <img src="image/rage.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section id="contact">
+    <div class="contact-left reveal">
+      <div class="section-label">Let's Talk</div>
+      <h2>READY TO <span class="grad">FLY?</span></h2>
+      <p>Tell us about your brand, your goals, and your challenges. We'll respond within 24 hours with a tailored growth plan — no generic pitches, ever.</p>
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="ci-icon">✉</div>
+          <div><div class="ci-label">Email</div><div class="ci-val">hello@webfly.agency</div></div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">☎</div>
+          <div><div class="ci-label">Phone</div><div class="ci-val">+91 6479391503</div></div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">📍</div>
+          <div><div class="ci-label">Postal Code</div><div class="ci-val">L4X 1Y8</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form-wrap reveal">
+      <div class="form-title">Send Us a Message</div>
+      <div class="contact-form">
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" placeholder="Arjun" /></div>
+          <div class="form-group"><label>Last Name</label><input type="text" placeholder="Sharma" /></div>
+        </div>
+        <div class="form-group"><label>Email Address</label><input type="email" placeholder="you@yourbrand.com" /></div>
+        <div class="form-group"><label>Company / Brand</label><input type="text" placeholder="Your Brand Name" /></div>
+        <div class="form-group">
+          <label>Service You Need</label>
+          <select>
+            <option value="">Select a service...</option>
+            <option>SEO &amp; Content Strategy</option>
+            <option>Paid Media (PPC / Meta Ads)</option>
+            <option>Social Media Marketing</option>
+            <option>Brand Identity &amp; Design</option>
+            <option>Web Design &amp; Development</option>
+            <option>Full Digital Marketing Strategy</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Tell Us About Your Goals</label><textarea rows="4" placeholder="Share your challenges, goals, budget range, and timeline..."></textarea></div>
+        <button type="button" class="form-submit" onclick="handleSubmit(this)">Send Message →</button>
+        <p class="form-note">✓ Reply within 24 hours &nbsp;·&nbsp; ✓ No spam &nbsp;·&nbsp; ✓ Free consultation</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="footer-logo">WEB<span class="fly">FLY</span></div>
+    <p class="footer-copy">© 2025 WebFly Digital Agency. All rights reserved.</p>
+    <ul class="footer-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#clients">Clients</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </footer>
+
+  <script>
+    /* ── Hamburger ── */
+    const hamburger   = document.getElementById('hamburger');
+    const mobileMenu  = document.getElementById('mobileMenu');
+    const menuOverlay = document.getElementById('menuOverlay');
+
+    hamburger.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('open');
+      menuOverlay.classList.toggle('open', open);
+      hamburger.classList.toggle('active', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    function closeMenu() {
+      mobileMenu.classList.remove('open');
+      menuOverlay.classList.remove('open');
+      hamburger.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    /* ── Scroll reveal ── */
+    const reveals = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 100);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.06 });
+    reveals.forEach(el => io.observe(el));
+
+    /* ── Active nav ── */
+    const secs  = document.querySelectorAll('section[id]');
+    const links = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let cur = '';
+      secs.forEach(s => { if (window.scrollY >= s.offsetTop - 130) cur = s.id; });
+      links.forEach(a => {
+        if (!a.classList.contains('nav-cta'))
+          a.style.color = a.getAttribute('href') === '#' + cur ? 'var(--ink)' : '';
+      });
+    });
+
+    /* ── Form submit ── */
+    function handleSubmit(btn) {
+      btn.textContent = "✓ Message Sent! We'll be in touch.";
+      btn.style.background = '#16a34a';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'Send Message →';
+        btn.style.background = '';
+        btn.disabled = false;
+      }, 4000);
+    }
+  </script>
+
+</body>
+</html>
